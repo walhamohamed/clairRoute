@@ -4,6 +4,8 @@ Routeur multitâche pour MindShift 3.0. Un prompt en français ou en anglais pro
 
 ## 1. Essayer l’application
 
+**Vidéo de démonstration :** [ClairRoute_demo.mp4](ClairRoute_demo.mp4) (24 s).
+
 Décompresser l’archive complète et ouvrir **ClairRoute.html** dans Firefox, Chrome ou Edge. Cette page contient le catalogue, les prédictions du modèle entraîné et le moteur de décision. Elle fonctionne hors ligne. Cliquer sur « Site vitrine », puis sur « Application complexe ». Pour tester l’abstention, essayer « Génère une vidéo ».
 
 ### Ajuster la qualité en entreprise
@@ -103,7 +105,7 @@ Le chemin local et les erreurs d’absence de configuration ont été testés. U
 
 ## Organisation et licence
 
-`web/` contient l’interface et le moteur de décision partagé, `ml/` le pipeline, `artifacts/` le modèle entraîné, `tests/` les vérifications, `results/` les métriques et la vidéo de démonstration, et `presentation/` le support du pitch (`ClairRoute_pitch.pptx`). Le jeu de données externe au code est le CSV fourni pour MindShift 3.0. Aucune autre source de données d’entraînement n’a été utilisée.
+`web/` contient l’interface et le moteur de décision partagé, `ml/` le pipeline, `artifacts/` le modèle entraîné, `tests/` les vérifications, `results/` les métriques, et `presentation/` le support du pitch (`ClairRoute_pitch.pptx`). La vidéo de démonstration est `ClairRoute_demo.mp4`, à la racine du dépôt. Le jeu de données externe au code est le CSV fourni pour MindShift 3.0. Aucune autre source de données d’entraînement n’a été utilisée.
 
 Le code du prototype est distribué sous licence Apache 2.0. Le dataset du hackathon garde les conditions de son fournisseur. Le fichier brut compressé `data/master_environmental_dataset.csv.gz` est versionné pour permettre la reproduction ; le fichier intermédiaire `data/clean.csv.gz` est ignoré par Git.
 
