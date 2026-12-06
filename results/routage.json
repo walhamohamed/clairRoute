@@ -1,0 +1,117 @@
+{
+  "protocol": "Rejeu sur toutes les dates de test. Un scénario soutenu par prompt et date. Référence fixe GPT-5 (high), sélection automatique à poids égaux pour eau et énergie. Scores benchmark du jour disponibles avant routage. Impact évalué sur estimations combinées CSV du jour.",
+  "dates": 61,
+  "classification": [
+    {
+      "prompt": "Crée un site vitrine pour un café avec un menu.",
+      "expected": "code",
+      "detected": "code",
+      "level": 0,
+      "ok": true
+    },
+    {
+      "prompt": "Build a sophisticated website with authentication, payment and a database.",
+      "expected": "code",
+      "detected": "code",
+      "level": 2,
+      "ok": true
+    },
+    {
+      "prompt": "Résous l’équation 2x + 3 = 9.",
+      "expected": "math",
+      "detected": "math",
+      "level": 0,
+      "ok": true
+    },
+    {
+      "prompt": "Prouve ce théorème complexe étape par étape.",
+      "expected": "math",
+      "detected": "math",
+      "level": 2,
+      "ok": true
+    },
+    {
+      "prompt": "Explique la photosynthèse.",
+      "expected": "science",
+      "detected": "science",
+      "level": 0,
+      "ok": true
+    },
+    {
+      "prompt": "Compare deux hypothèses en physique et propose une preuve complexe.",
+      "expected": "science",
+      "detected": "science",
+      "level": 2,
+      "ok": true
+    },
+    {
+      "prompt": "Reformule ce courriel en trois phrases.",
+      "expected": "text",
+      "detected": "text",
+      "level": 0,
+      "ok": true
+    },
+    {
+      "prompt": "Rédige un script vidéo pour une campagne.",
+      "expected": "text",
+      "detected": "text",
+      "level": 0,
+      "ok": true
+    },
+    {
+      "prompt": "Résume ce rapport de 90 pages et cite les annexes.",
+      "expected": "long",
+      "detected": "long",
+      "level": 1,
+      "ok": true
+    },
+    {
+      "prompt": "Compare les tendances sur ce graphique.",
+      "expected": "vision",
+      "detected": "vision",
+      "level": 1,
+      "ok": true
+    },
+    {
+      "prompt": "Explique les options de ce forfait mobile.",
+      "expected": "tools",
+      "detected": "tools",
+      "level": 0,
+      "ok": true
+    },
+    {
+      "prompt": "Optimise un abonnement mobile avec plusieurs contraintes complexes.",
+      "expected": "tools",
+      "detected": "tools",
+      "level": 2,
+      "ok": true
+    },
+    {
+      "prompt": "Génère une vidéo de dix secondes.",
+      "expected": null,
+      "detected": null,
+      "level": null,
+      "ok": true
+    },
+    {
+      "prompt": "Bonjour !",
+      "expected": null,
+      "detected": null,
+      "level": null,
+      "ok": true
+    }
+  ],
+  "total": 732,
+  "served": 484,
+  "referencePresent": 484,
+  "paired": 484,
+  "baselineThresholdOK": 484,
+  "actualWh": {
+    "router": 714.1475366804967,
+    "fixed": 9822.14257463242
+  },
+  "actualMl": {
+    "router": 1440.8490668623058,
+    "fixed": 45357.2512464601
+  }
+}

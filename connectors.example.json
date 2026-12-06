@@ -1,0 +1,11 @@
+[
+  {
+    "model": "Gemini 2.5 Pro (AI Studio)",
+    "api": "gemini-2.5-pro",
+    "host": "Google",
+    "endpoint": "https://gateway.example.org/v1/chat/completions",
+    "keyEnv": "LLM_API_KEY",
+    "deployment": "remplacer-par-le-deploiement-correspondant",
+    "tokenParameter": "max_tokens"
+  }
+]

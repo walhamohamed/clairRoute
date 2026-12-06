@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+.env
+connectors.local.json
+artifacts/train.csv.gz
+artifacts/validation.csv.gz
+artifacts/test.csv.gz
+data/clean.csv.gz

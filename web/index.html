@@ -1,0 +1,19 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ClairRoute · Routeur de LLM</title><link rel="stylesheet" href="style.css"></head>
+<body><header><b class="brand">◒ &nbsp;ClairRoute</b><span>Laboratoire de routage</span></header>
+<main><div class="intro"><h1>Quel modèle pour votre demande&nbsp;?</h1><p>Comparez les modèles selon la tâche, leur score de qualité et l’empreinte estimée d’une réponse.</p></div>
+<div class="grid"><section class="panel"><h2>Votre demande</h2>
+<form id="form"><label for="prompt">Prompt</label><textarea id="prompt" maxlength="12000" required placeholder="Décrivez ce que vous souhaitez réaliser…"></textarea>
+<div class="examples" aria-label="Exemples"><button type="button" data-example="0">Site vitrine</button><button type="button" data-example="1">Application complexe</button><button type="button" data-example="2">Mathématiques</button></div>
+<details><summary>Ajuster la tâche et les critères de qualité</summary><div class="pair"><label>Famille<select id="task"><option value="">Détection automatique</option></select></label><label>Difficulté<select id="level"><option value="">Estimation automatique</option><option value="0">Simple</option><option value="1">Intermédiaire</option><option value="2">Avancé</option></select></label></div>
+
+<div class="pair"><label>Tokens de sortie<select id="tokens"><option value="">Selon la difficulté</option><option>300</option><option>1000</option><option>1500</option><option>2000</option></select></label></div></details>
+<div class="quality"><label for="quality">Qualité minimale pour votre entreprise <output id="qualityValue" for="quality">Auto</output></label>
+<input type="range" id="quality" min="0" max="100" step="1" value="35" aria-describedby="qualityHelp">
+<p id="qualityHelp">Score de benchmark sur 100. Déplacez le curseur pour comparer les estimations à longueur de réponse identique.</p>
+<button type="button" class="reset" id="autoQuality">Revenir au seuil conseillé</button></div>
+<button class="primary">Comparer les modèles <span>→</span></button></form></section>
+<section class="panel result" aria-live="polite"><h2>Recommandation</h2><div id="result"></div></section></div>
+<section class="alternatives" id="others"></section>
+<aside class="iso"><strong>Suivi environnemental de l’entreprise</strong><p>Ces estimations peuvent alimenter votre suivi interne. La certification ISO 14001 concerne le système de management environnemental de l’organisation et relève d’un audit indépendant. <a href="https://www.iso.org/fr/home/insights-news/resources/iso-14001-explained.html" target="_blank" rel="noopener noreferrer">Comprendre ISO 14001</a></p></aside>
+<footer><span>MindShift 3.0 &nbsp; / &nbsp; Données du hackathon</span><span id="snapshot"></span></footer></main>
+<script src="catalog.js"></script><script src="router.js"></script><script src="app.js"></script></body></html>

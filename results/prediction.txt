@@ -1,0 +1,31 @@
+train 50239 2025-09-10 2026-07-20
+validation 3120 2026-07-21 2026-09-18
+test 6562 2026-09-19 2026-11-18
+{
+  "validation": {
+    "ExtraTrees": {
+      "MAE_Wh": 0.054801552363309816,
+      "MAE_mL": 0.2586324307851225
+    },
+    "derniere_valeur": {
+      "MAE_Wh": 4.6686301548339917e-17,
+      "MAE_mL": 9.337260309667983e-17
+    }
+  },
+  "test": {
+    "ExtraTrees": {
+      "MAE_Wh": 0.08926696811806616,
+      "MAE_mL": 0.4077603396535931
+    },
+    "derniere_valeur": {
+      "MAE_Wh": 0.06950031321119365,
+      "MAE_mL": 0.36173065029693097
+    }
+  }
+}
+programmation                        Model           API ID  LiveCodeBench (Coding)  energie_Wh  eau_mL
+Grok 3 mini Reasoning (high) grok-3-mini-beta                    70.0    0.346702 1.17784
+maths                        Model           API ID  AIME 2025 (Competition Math)  energie_Wh  eau_mL
+Grok 3 mini Reasoning (high) grok-3-mini-beta                          85.0    0.346702 1.17784
+science            Model                                    API ID  GPQA Diamond (Scientific Reasoning)  energie_Wh   eau_mL
+Llama 4 Maverick us.meta.llama4-maverick-17b-instruct-v1:0                                 67.0    0.074782 0.394693

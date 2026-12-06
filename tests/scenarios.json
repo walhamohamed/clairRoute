@@ -1,0 +1,16 @@
+[
+ ["Crée un site vitrine pour un café avec un menu.", "code",0],
+ ["Build a sophisticated website with authentication, payment and a database.", "code",2],
+ ["Résous l’équation 2x + 3 = 9.", "math",0],
+ ["Prouve ce théorème complexe étape par étape.", "math",2],
+ ["Explique la photosynthèse.", "science",0],
+ ["Compare deux hypothèses en physique et propose une preuve complexe.", "science",2],
+ ["Reformule ce courriel en trois phrases.", "text",0],
+ ["Rédige un script vidéo pour une campagne.", "text",0],
+ ["Résume ce rapport de 90 pages et cite les annexes.", "long",1],
+ ["Compare les tendances sur ce graphique.", "vision",1],
+ ["Explique les options de ce forfait mobile.", "tools",0],
+ ["Optimise un abonnement mobile avec plusieurs contraintes complexes.", "tools",2],
+ ["Génère une vidéo de dix secondes.", null,null],
+ ["Bonjour !", null,null]
+]
